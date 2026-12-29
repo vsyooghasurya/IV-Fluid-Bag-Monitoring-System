@@ -1,2 +1,2 @@
 # IV-Fluid-Bag-Monitoring-System
-ESP32 and Raspberry Pi based patient monitoring system
+IoT-based IV fluid monitoring system using ESP32, load cell, LCD and Blynk
